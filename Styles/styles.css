@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+
+
+
+
+*{
+   font-family: "Shadows Into Light", cursive;   
+}
+
+
+
+
+body{
+    background:  #673AB7;
+}
+
+main {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    
+    flex-direction: column;
+    align-items: center;
+}
+
+form {
+    background-color: #ffffff;
+    width: 60%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+
+form>h2{
+   padding: 25px;
+   color: #673AB7;
+   font-size: 30px;
+   font-weight: 600px;
+}
+
+
+
+.Botao{
+    display: flex;
+    width: 89%;
+    height: 45px;
+    border: 2px solid #000;
+    border-radius: 5px;
+    margin-bottom: 35px;
+    font-size: larger;
+}
+button{
+  width: 80%;
+  height: 40px;
+  background-color:  #9575CD;
+  border: none;
+  border-radius: 5px;
+  color: #ffffff;
+}
+
+form>span{
+    margin-top: 30px;
+    gap: 20px;
+}
